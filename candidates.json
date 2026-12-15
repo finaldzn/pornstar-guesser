@@ -3213,15 +3213,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CoCo%20Brown%20-%202013%20AVN%20Awards%20%288396773511%29.jpg?width=480"
   },
   {
-    "id": "Q19830670",
-    "name": "Colt 45",
-    "gender": "f",
-    "workStart": 1995,
-    "birth": 1963,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Breast%20implants%20%28Colt%2045%29.JPG?width=480"
-  },
-  {
     "id": "Q2997003",
     "name": "Coralie Trinh Thi",
     "gender": "f",
@@ -5940,6 +5931,15 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justine%20Joli%20at%20AVN%20Awards%202011%20cropped.jpg?width=480"
   },
   {
+    "id": "Q16647694",
+    "name": "Justine Romee",
+    "gender": "f",
+    "workStart": null,
+    "birth": 1965,
+    "country": "Q30",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Justine%20Romee%20r050024.png?width=480"
+  },
+  {
     "id": "Q1768172",
     "name": "Jynx Maze",
     "gender": "f",
@@ -6345,15 +6345,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/KellyErikson.jpg?width=480"
   },
   {
-    "id": "Q18155468",
-    "name": "Kelly Jean Van Dyke",
-    "gender": "f",
-    "workStart": null,
-    "birth": 1958,
-    "country": "Q30",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jack_Nance_in_Eraserhead_trailer_HQ.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-  },
-  {
     "id": "Q437657",
     "name": "Kelly Kline",
     "gender": "f",
@@ -6375,7 +6366,7 @@
     "id": "Q461055",
     "name": "Kelly Nichols",
     "gender": "f",
-    "workStart": 1980,
+    "workStart": 1979,
     "birth": 1956,
     "country": "Q30",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelly%20Nichols%202014.jpg?width=480"
@@ -7524,6 +7515,15 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorna%20Morgan.JPG?width=480"
   },
   {
+    "id": "Q1735591",
+    "name": "Lorraine Sisco",
+    "gender": "f",
+    "workStart": 1998,
+    "birth": 1978,
+    "country": "Q145",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tall%20Goddess%20at%202005%20AEE%20Awards.jpg?width=480"
+  },
+  {
     "id": "Q3260117",
     "name": "Lou Charmelle",
     "gender": "f",
@@ -7648,15 +7648,6 @@
     "birth": 1993,
     "country": "Q159",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luxury%20Girl%202023.jpg?width=480"
-  },
-  {
-    "id": "Q6676669",
-    "name": "Lyla Lei",
-    "gender": "f",
-    "workStart": null,
-    "birth": 1983,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyla%20Lei.jpg?width=480"
   },
   {
     "id": "Q24524783",
@@ -7956,6 +7947,15 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mary_Carey_2011.jpg/480px-Mary_Carey_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
+    "id": "Q16056069",
+    "name": "Mary Jane",
+    "gender": "f",
+    "workStart": 1997,
+    "birth": 1975,
+    "country": "Q30",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Jane%20at%20IA2000%204.jpg?width=480"
+  },
+  {
     "id": "Q4349341",
     "name": "Mary Millington",
     "gender": "f",
@@ -8037,15 +8037,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maya%20Hills%20AVN%20Awards%20AEE%20Expo%20Photos.jpg?width=480"
   },
   {
-    "id": "Q18817699",
-    "name": "Mayu Suzuki",
-    "gender": "f",
-    "workStart": null,
-    "birth": 1994,
-    "country": "Q17",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stage%20greeting%20for%20the%20film%20%22Love%20is%20Augmented%20Reality%22IMG%200273cu.jpg?width=480"
-  },
-  {
     "id": "Q57538529",
     "name": "Mayuki Itō",
     "gender": "f",
@@ -8080,6 +8071,15 @@
     "birth": 1964,
     "country": "Q30",
     "image_url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Meganleigh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "Q29530465",
+    "name": "Megan Martinez",
+    "gender": "f",
+    "workStart": null,
+    "birth": 1983,
+    "country": "Q96",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Megan%20Martinez%20at%20Penthouse%20Talent%20Call.jpg?width=480"
   },
   {
     "id": "Q1370137",
@@ -8323,6 +8323,15 @@
     "birth": 1983,
     "country": "Q38",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Ferrari%20at%202007%20AEE%20Friday.JPG?width=480"
+  },
+  {
+    "id": "Q28465824",
+    "name": "Michelle Lay",
+    "gender": "f",
+    "workStart": null,
+    "birth": 1969,
+    "country": "Q30",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle%20Lay%20at%20AVN%20Adult%20Entertainment%20Expo%202009.jpg?width=480"
   },
   {
     "id": "Q2979736",
@@ -8638,6 +8647,15 @@
     "birth": 1947,
     "country": "Q17",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miwa%20Takada%201962.jpg?width=480"
+  },
+  {
+    "id": "Q27150448",
+    "name": "Miyu Saitô",
+    "gender": "f",
+    "workStart": null,
+    "birth": 1994,
+    "country": "Q17",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IMG%20%E6%96%89%E8%97%A4%E3%81%BF%E3%82%86.jpg?width=480"
   },
   {
     "id": "Q242219",
@@ -9324,6 +9342,15 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ovidie-mars-2017.jpg?width=480"
   },
   {
+    "id": "Q29530442",
+    "name": "Paige Ashley",
+    "gender": "f",
+    "workStart": null,
+    "birth": 1987,
+    "country": "Q145",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paige%20Ashley%20at%20AVN%20Adult%20Entertainment%20Expo%202009%20%281%29.jpg?width=480"
+  },
+  {
     "id": "Q3893601",
     "name": "Paola Montenero",
     "gender": "f",
@@ -9432,15 +9459,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoenix%20Marie%20-%202014%20AVN%20Adult%20Entertainment%20Expo%20AEE%20at%20Hard%20Rock%20Hotel.jpg?width=480"
   },
   {
-    "id": "Q6074585",
-    "name": "Phyllisha Anne",
-    "gender": "f",
-    "workStart": 1997,
-    "birth": 1972,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phyllisha%20Anne%20CES2000.jpg?width=480"
-  },
-  {
     "id": "Q27119500",
     "name": "Piper Perri",
     "gender": "f",
@@ -9531,15 +9549,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachael%20Madori%20Inked%202015.jpg?width=480"
   },
   {
-    "id": "Q10356879",
-    "name": "Rachel Love",
-    "gender": "f",
-    "workStart": 1993,
-    "birth": 1973,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel%20Love.jpg?width=480"
-  },
-  {
     "id": "Q4398684",
     "name": "Rachel Rotten",
     "gender": "f",
@@ -9601,15 +9610,6 @@
     "birth": null,
     "country": "Q33",
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rakel_Liekki.jpg/480px-Rakel_Liekki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
-    "id": "Q7291718",
-    "name": "Randi Wright",
-    "gender": "f",
-    "workStart": null,
-    "birth": 1985,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Randi%20Wright%20DSC%200069.JPG?width=480"
   },
   {
     "id": "Q4974200",
@@ -9763,15 +9763,6 @@
     "birth": 1974,
     "country": "Q30",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reyna%20Leone%20at%20Erotica%20LA%202005%202.jpg?width=480"
-  },
-  {
-    "id": "Q10358931",
-    "name": "Reina Matsushima",
-    "gender": "f",
-    "workStart": null,
-    "birth": 1987,
-    "country": "Q17",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reina%20Matsushima%2C%202007%20%28cropped%29.jpg?width=480"
   },
   {
     "id": "Q67498529",
@@ -10123,15 +10114,6 @@
     "birth": 1997,
     "country": "Q17",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryo%20Harusaki.png?width=480"
-  },
-  {
-    "id": "Q7396399",
-    "name": "Sabrina Blond",
-    "gender": "f",
-    "workStart": null,
-    "birth": 1987,
-    "country": "Q213",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sabrina%20Scribbler.jpg?width=480"
   },
   {
     "id": "Q3460743",
@@ -10683,15 +10665,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharka%20Blue%20crop.jpg?width=480"
   },
   {
-    "id": "Q19841329",
-    "name": "Sharon Lee",
-    "gender": "f",
-    "workStart": 2009,
-    "birth": 1988,
-    "country": "Q142",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharon%20Lee%202.jpg?width=480"
-  },
-  {
     "id": "Q448414",
     "name": "Sharon Mitchell",
     "gender": "f",
@@ -10816,6 +10789,15 @@
     "birth": 1990,
     "country": "Q17",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelly%20Fujii%2C%202010%20%28cropped%29.JPG?width=480"
+  },
+  {
+    "id": "Q3481921",
+    "name": "Sheri St. Claire",
+    "gender": "f",
+    "workStart": 1983,
+    "birth": 1957,
+    "country": "Q30",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Felecia_CES_2002.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
     "id": "Q19561259",
@@ -11223,6 +11205,15 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stefani%20Morgan%20Porn%20Star%20Karaoke%202007-10-02%206%20adjusted.jpg?width=480"
   },
   {
+    "id": "Q1665331",
+    "name": "Stella Styles",
+    "gender": "f",
+    "workStart": 2010,
+    "birth": 1985,
+    "country": "Q183",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stella%20Stylez%202012.jpg?width=480"
+  },
+  {
     "id": "Q268131",
     "name": "Stephanie Swift",
     "gender": "f",
@@ -11448,6 +11439,15 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanner%20Mayes%202010.jpg?width=480"
   },
   {
+    "id": "Q17566604",
+    "name": "Tanya Danielle",
+    "gender": "f",
+    "workStart": 1997,
+    "birth": 1976,
+    "country": "Q30",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanya%20Danielle.jpg?width=480"
+  },
+  {
     "id": "Q628046",
     "name": "Tanya Tate",
     "gender": "f",
@@ -11590,6 +11590,15 @@
     "birth": 1978,
     "country": "Q28",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tera%20Bond%201.jpg?width=480"
+  },
+  {
+    "id": "Q15624511",
+    "name": "Tera Heart",
+    "gender": "f",
+    "workStart": null,
+    "birth": 1968,
+    "country": "Q30",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tera%20heart.jpg?width=480"
   },
   {
     "id": "Q30628",
@@ -12294,15 +12303,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fov%C3%A9a%20Sex%20Dreamers.jpg?width=480"
   },
   {
-    "id": "Q6164286",
-    "name": "Vixen LaMoore",
-    "gender": "f",
-    "workStart": 2000,
-    "birth": 1982,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vixen%20Lamoore.jpg?width=480"
-  },
-  {
     "id": "Q20608058",
     "name": "Vyxen Steel",
     "gender": "f",
@@ -12366,15 +12366,6 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitney%20Stevens.jpg?width=480"
   },
   {
-    "id": "Q6169385",
-    "name": "XXXena",
-    "gender": "f",
-    "workStart": 1999,
-    "birth": 1973,
-    "country": "Q30",
-    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xxxena.jpg?width=480"
-  },
-  {
     "id": "Q5934959",
     "name": "Yaiza del Mar",
     "gender": "f",
@@ -12409,6 +12400,15 @@
     "birth": 1994,
     "country": "Q30",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yhivi%20at%20AVN%20Adult%20Entertainment%20Expo%202016%20%2825571738351%29.jpg?width=480"
+  },
+  {
+    "id": "Q128034088",
+    "name": "Yu Tano",
+    "gender": "f",
+    "workStart": null,
+    "birth": null,
+    "country": "Q17",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_7361.jpg/480px-Trend_Girls_Photo_Session_%28September_28%2C_2025%29_IMG_7361.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "Q22128111",
@@ -12463,6 +12463,15 @@
     "birth": 1986,
     "country": "Q30",
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/D6B%201834%20-%20Yurizan%20Beltran%20%2812214054794%29.jpg?width=480"
+  },
+  {
+    "id": "Q128034088",
+    "name": "Yū Tano",
+    "gender": "f",
+    "workStart": null,
+    "birth": 2003,
+    "country": "Q17",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yu%20Tano%2C%202025%20%28cropped%29.jpg?width=480"
   },
   {
     "id": "Q33071818",
